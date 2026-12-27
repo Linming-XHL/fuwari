@@ -16,6 +16,12 @@ export const friendLinks: FriendLink[] = [
 		description: "永远相信美好的事情即将发生",
 		avatar: "https://raw.githubusercontent.com/5ime/img/master/avatar.jpg",
 	},
+        {
+                name: "墨染柒",
+                url: "https://card.moranqi.ink",
+                description: "-",
+                avatar: "https://q1.qlogo.cn/g?b=qq&nk=3773704332&s=640",
+        },
 	{
 		name: "Aicsukの世界(HTTP)",
 		url: "http://www.aicsuk.net/",
@@ -27,7 +33,7 @@ export const friendLinks: FriendLink[] = [
 		url: "https://blog.luoh.org/",
 		description: "落人间，破三弦，忆李仙",
 		avatar:
-			"https://cdn2.elh.dpdns.org/picture/2025/57bd486ead4f5b34a28aea7f160a70ae.avif",
+		"https://cdn2.elh.dpdns.org/picture/2025/57bd486ead4f5b34a28aea7f160a70ae.avif",
 	},
 	{
 		name: "Z次元",
